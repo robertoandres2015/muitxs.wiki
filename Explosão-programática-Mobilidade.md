@@ -10,14 +10,14 @@ Juliana Afonso
 • Programa de fiscalização online em tempo real das viagens e criação de uma base de informações públicas
  
 Augusto Schmidt
-• Bicicletarios seguros em todas as estações de estação BHBUS (Barreiro, Pampulha, etc.) e também ao lado de estações de metrô + rodoviaria + parque municipal
+• Bicicletários seguros em todas as estações de estação BHBUS (Barreiro, Pampulha, etc.) e também ao lado de estações de metrô + rodoviária + parque municipal
 • Ciclofaixas de lazer: uma rede de lazer aos domingos;
 • Baixar a velocidade em toda a cidade, sem exceção. Máximo 50km/h, tornando 30 km/h a regra.
 • Sinalização para pedestres e ciclistas em toda a cidade
 • Liberar os parques para as bicicletas
  
 Lucio Gregori
-• Codigo municipal de desempenho do transporte coletivo.
+• Código municipal de desempenho do transporte coletivo.
         	• Aprovado no período máximo de 6 meses e inscrito na lei orgânica do município
         	• Estabelecer legislação sobre calçadas, que passam a ser responsabilidade da prefeitura, com taxa específica;
         	• Extinguir a catraca do interior dos ônibus; Substituir pelo acesso pago previamente ou por sistema de auditoria
