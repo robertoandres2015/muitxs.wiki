@@ -10,18 +10,27 @@ Juliana Afonso
 • Programa de fiscalização online em tempo real das viagens e criação de uma base de informações públicas
  
 Augusto Schmidt
+
 • Bicicletários seguros em todas as estações de estação BHBUS (Barreiro, Pampulha, etc.) e também ao lado de estações de metrô + rodoviária + parque municipal
+
 • Ciclofaixas de lazer: uma rede de lazer aos domingos;
+
 • Baixar a velocidade em toda a cidade, sem exceção. Máximo 50km/h, tornando 30 km/h a regra.
+
 • Sinalização para pedestres e ciclistas em toda a cidade
+
 • Liberar os parques para as bicicletas
  
 Lucio Gregori
 • Código municipal de desempenho do transporte coletivo.
-        	• Aprovado no período máximo de 6 meses e inscrito na lei orgânica do município
-        	• Estabelecer legislação sobre calçadas, que passam a ser responsabilidade da prefeitura, com taxa específica;
-        	• Extinguir a catraca do interior dos ônibus; Substituir pelo acesso pago previamente ou por sistema de auditoria
-        	• Faixa exclusiva obrigatória, a partir de um certo volume de tráfego de transporte coletivo em qualquer via, é obrigatória a existência da faixa exclusiva;
+        	
+• Aprovado no período máximo de 6 meses e inscrito na lei orgânica do município
+
+• Estabelecer legislação sobre calçadas, que passam a ser responsabilidade da prefeitura, com taxa específica;
+
+• Extinguir a catraca do interior dos ônibus; Substituir pelo acesso pago previamente ou por sistema de auditoria
+        	
+• Faixa exclusiva obrigatória, a partir de um certo volume de tráfego de transporte coletivo em qualquer via, é obrigatória a existência da faixa exclusiva;
         	• Número máximo de passageiro por metro quadrado igual ou inferior a 5 em qualquer horário
 • Corredores exclusivos com tarifa zero;
 • Bilhete metropolitano com tarifa única;
