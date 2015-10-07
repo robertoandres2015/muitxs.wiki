@@ -2,8 +2,11 @@ Juliana Afonso
 • Elaboração do projeto do Metrô. Instalação da linha 2 e depois Pampulha
 
 • Criação do fundo municipal de mobilidade urbana, voltado para a redução da tarifa e que tenha claro origem e destinação dos recursos; Tarifa Zero quer que o fundo subsidie a tarifa.
+
 • Elaboração de um código de desempenho do transporte coletivo; Ciclofaixas
+
 • Transformar o comurb em deliberativo; rever a composição;
+
 • Programa de fiscalização online em tempo real das viagens e criação de uma base de informações públicas
  
 Augusto Schmidt
